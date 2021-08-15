@@ -1,5 +1,3 @@
-# API Routes
-
 ## Users:
 
 **POST** `/api/users`
