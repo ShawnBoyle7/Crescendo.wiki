@@ -21,13 +21,6 @@
 > Routes user to a specific user's library
 
 
-## Songs:
-
-**GET** `/genres/:genreId/songs`
-
-> Displays a directory of songs sorted by genre
-
-
 ## Playlists:
 
 **GET** `/playlists`
@@ -63,6 +56,13 @@
 **GET** `/artists/:artistId/albums/:albumId`
 
 > Displays a specific album from a specific artist
+
+
+## Songs:
+
+**GET** `/genres/:genreId/songs`
+
+> Displays a directory of songs sorted by genre
 
 
 ## Genres:
