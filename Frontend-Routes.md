@@ -1,4 +1,4 @@
-## User Routing:
+## User:
 
 **GET** `/`
 
