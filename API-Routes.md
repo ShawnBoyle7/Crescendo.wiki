@@ -42,7 +42,7 @@
 > Deletes a specific song by ID
 
 
-## Genres
+## Genres:
 
 **GET** `/api/genres`
 
