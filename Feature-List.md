@@ -24,6 +24,10 @@
 * Logged in users can like an album to add it to their library.
 * All users can view a specific artist's albums.
 * All users can view a specific artist's specific album.
+
 ## 6. Genres
+* All users can view a list of genres to select.
+* All users can browse either artists or songs from a specific genre.
 
 ## 7. Songs
+* ???
