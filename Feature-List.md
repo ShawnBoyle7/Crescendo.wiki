@@ -8,7 +8,7 @@
 
 ## 2. Hosting on Heroku
 
-* Hosted constantly for 24/7 access.
+* Hosted with 24/7 access.
 
 ## 3. Playlists
 
@@ -21,7 +21,9 @@
 * All users can access an artist's page, where they can view their information and discography.
 
 ## 5. Albums
-
+* Logged in users can like an album to add it to their library.
+* All users can view a specific artist's albums.
+* All users can view a specific artist's specific album.
 ## 6. Genres
 
 ## 7. Songs
