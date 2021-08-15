@@ -1,0 +1,1 @@
+![Schema Image](https://imgur.com/ft2PmCH)
