@@ -1,1 +1,1 @@
-![Schema Image](https://i.imgur.com/ft2PmCH.png)
+![Schema Image](https://i.imgur.com/KPSEA5z.png)
