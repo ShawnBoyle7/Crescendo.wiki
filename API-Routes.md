@@ -19,9 +19,9 @@
 
 ## Songs:
 
-**GET** `/api/songs`
+**GET** `/api/genres/:genreId/songs`
 
-> Reads all songs
+> Reads all songs of a specific genre
 
 **GET** `/api/songs/:songId`
 
@@ -43,11 +43,15 @@
 
 **GET** `/api/artists`
 
-> Reads all artists
+> Read a list of artists sorted by number of followers
 
 **GET** `/api/artists/:artistId`
 
-> Reads a specific artist by ID
+> Read a specific artist by ID
+
+**GET** `/api/genres/genreId/artists`
+
+> Read a list of artists from a specific genre
 
 
 ## Albums:
