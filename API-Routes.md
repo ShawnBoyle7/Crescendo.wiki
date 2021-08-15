@@ -17,26 +17,27 @@
 > Deletes a user by ID
 
 
-## Songs:
+## Playlists:
 
-**GET** `/api/genres/:genreId/songs`
+**POST** `/api/playlists`
 
-> Reads all songs of a specific genre
+> Creates a new playlist
 
-**GET** `/api/songs/:songId`
+**GET** `/api/users/:userId/playlists`
 
-> Reads a specific song by ID
+> Gets playlists for a user
 
+**GET** `/api/playlists/:playlistId`
 
-## Genres:
+> Gets a playlist by ID for a user
 
-**GET** `/api/genres`
+**PUT** `/api/playlists/:playlistId`
 
-> Reads all the genres
+> Updates a playlist by ID for a user
 
-**GET** `/api/genres/:genreId`
+**DELETE** `/api/playlists/:playlistId`
 
-> Reads a specific genre ID
+> Deletes a playlist by ID for a user
 
 
 ## Artists:
@@ -69,24 +70,31 @@
 > Reads albums a user added to their library
 
 
-## Playlists:
+## Songs:
 
-**POST** `/api/playlists`
+**GET** `/api/genres/:genreId/songs`
 
-> Creates a new playlist
+> Reads all songs of a specific genre
 
-**GET** `/api/users/:userId/playlists`
+**GET** `/api/songs/:songId`
 
-> Gets playlists for a user
+> Reads a specific song by ID
 
-**GET** `/api/playlists/:playlistId`
 
-> Gets a playlist by ID for a user
+## Genres:
 
-**PUT** `/api/playlists/:playlistId`
+**GET** `/api/genres`
 
-> Updates a playlist by ID for a user
+> Reads all the genres
 
-**DELETE** `/api/playlists/:playlistId`
+**GET** `/api/genres/:genreId`
 
-> Deletes a playlist by ID for a user
+> Reads a specific genre ID
+
+
+
+
+
+
+
+
