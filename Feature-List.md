@@ -33,7 +33,7 @@
 * All users can view a list of songs from a specific genre.
 
 ## 8. Search
-* All users can search for ???
+* All users can search for a song, artist, or genre. This search will render a page with results for each of those criteria.
 
 ## 9. Song Player
 * All users can play songs through buttons with play, pause, and volume slider features.
