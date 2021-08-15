@@ -17,7 +17,7 @@
 ## 4. Artists
 
 * Logged in users can follow an artist to add them to their library.
-* All users can browse artists sorted by genre.
+* All users can browse artists from a specific genre.
 * All users can access an artist's page, where they can view their information and discography.
 
 ## 5. Albums
@@ -30,4 +30,10 @@
 * All users can browse either artists or songs from a specific genre.
 
 ## 7. Songs
-* ???
+* All users can view a list of songs from a specific genre.
+
+## 8. Search
+* All users can search for ???
+
+## 9. Song Player
+* All users can play songs through buttons with play, pause, and volume slider features.
