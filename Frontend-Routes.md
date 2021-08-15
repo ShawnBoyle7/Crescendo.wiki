@@ -31,3 +31,13 @@
 
 > Routes user to one of their specific playlists by ID
 
+
+## Artists:
+
+**GET** `/artists`
+
+> Displays a directory of artists sorted by genre
+
+**GET** `/artists/:artistId`
+
+> Displays a specific artist's page by ID
