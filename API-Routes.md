@@ -4,7 +4,7 @@
 
 **POST** `/api/users`
 
-> Creates a new user when they sign up.
+> Creates a new user when they sign up
 
 **GET** `/api/users/:userId`
 
@@ -53,58 +53,24 @@
 > Reads a specific genre ID
 
 
-## :
+## Artists:
 
-**** `/api/`
+**GET** `/api/artists`
 
-> 
+> Reads all artists
 
-**** `/api/`
+**GET** `/api/artists/:artistId`
 
-> 
+> Reads a specific artist by ID
 
-**** `/api/`
+## Albums:
 
-> 
-
-**** `/api/`
+**** `/api/???`
 
 > 
 
+## Playlists:
 
-## :
-
-**** `/api/`
-
-> 
-
-**** `/api/`
-
-> 
-
-**** `/api/`
-
-> 
-
-**** `/api/`
-
-> 
-
-
-## :
-
-**** `/api/`
-
-> 
-
-**** `/api/`
-
-> 
-
-**** `/api/`
-
-> 
-
-**** `/api/`
+**** `/api/???`
 
 > 
