@@ -34,10 +34,59 @@
 
 ## Artists:
 
+**GET** `/artists/:artistId`
+
+> Displays a specific artist's page by ID
+
+
+## Albums:
+
+**GET** `/artists/:artistId/albums`
+
+> Displays a directory of albums from a specific artist
+
+**GET** `/artists/:artistId/albums/:albumId`
+
+> Displays a specific album from a specific artist
+
+
+## Genres:
+
+**GET** `/genres`
+
+> Displays a directory of genres
+
+**GET** `/genres/:genreId`
+
+> Displays a specific genre where you can browse either artists or songs from the genre
+
+**GET** `/genres/:genreId/artists`
+
+> Displays a directory of artists sorted by genre
+
+**GET** `/genres/:genreId/songs`
+
+> Displays a directory of songs sorted by genre
+
+
+
+
+
+
+
+
+## ???:
+
 **GET** `/artists`
 
 > Displays a directory of artists sorted by genre
 
-**GET** `/artists/:artistId`
+**GET** `/genres/:genreId/songs`
 
-> Displays a specific artist's page by ID
+> Displays a directory of songs from a specific genre
+
+**GET** `/genres/:genreId/songs/:songId`
+
+> Displays a specific song from a specific genre
+
+
