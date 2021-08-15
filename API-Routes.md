@@ -76,3 +76,15 @@
 **GET** `/api/users/:userId/playlists`
 
 > Gets playlists for a user
+
+**GET** `/api/playlists/:playlistId`
+
+> Gets a playlist by ID for a user
+
+**PUT** `/api/playlists/:playlistId`
+
+> Updates a playlist by ID for a user
+
+**DELETE** `/api/playlists/:playlistId`
+
+> Deletes a playlist by ID for a user
