@@ -43,7 +43,7 @@
 
 **GET** `/api/artists`
 
-> Read a list of artists sorted by number of followers
+> Read a list of artists sorted by follower count
 
 **GET** `/api/artists/:artistId`
 
