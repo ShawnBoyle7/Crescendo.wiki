@@ -20,6 +20,11 @@
 
 > Routes user to a specific user's library
 
+## Songs:
+
+**GET** `/genres/:genreId/songs`
+
+> Displays a directory of songs sorted by genre
 
 ## Playlists:
 
@@ -34,9 +39,17 @@
 
 ## Artists:
 
+**GET** `/artists`
+
+> Displays a directory of artists sorted by follower count
+
 **GET** `/artists/:artistId`
 
 > Displays a specific artist's page by ID
+
+**GET** `/genres/:genreId/artists`
+
+> Displays a directory of artists from a specific genre
 
 
 ## Albums:
@@ -60,25 +73,11 @@
 
 > Displays a specific genre where you can browse either artists or songs from the genre
 
-**GET** `/genres/:genreId/artists`
 
-> Displays a directory of artists sorted by genre
+## Songs:
 
 **GET** `/genres/:genreId/songs`
 
 > Displays a directory of songs sorted by genre
-
-
-
-
-
-
-
-
-## ???:
-
-**GET** `/artists`
-
-> Displays a directory of artists sorted by genre
 
 
