@@ -23,10 +23,6 @@
 
 ## Playlists:
 
-**POST** `/playlists`
-
-> Creates a new playlist
-
 **GET** `/playlists`
 
 > Routes user to their playlists
@@ -35,10 +31,3 @@
 
 > Routes user to one of their specific playlists by ID
 
-**PUT** `/playlists/:playlistId`
-
-> Edits an existing playlist
-
-**DELETE** `/playlists/:playlistId`
-
-> Deletes an existing playlist
