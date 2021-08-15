@@ -21,10 +21,6 @@
 
 ## Songs:
 
-**POST** `/api/songs`
-
-> Creates a new song
-
 **GET** `/api/songs`
 
 > Reads all songs
@@ -32,14 +28,6 @@
 **GET** `/api/songs/:songId`
 
 > Reads a specific song by ID
-
-**PUT** `/api/songs/:songId`
-
-> Edits a specific song by ID
-
-**DELETE** `/api/songs/:songId`
-
-> Deletes a specific song by ID
 
 
 ## Genres:
@@ -63,14 +51,28 @@
 
 > Reads a specific artist by ID
 
+
 ## Albums:
 
-**** `/api/???`
+**GET** `/api/artists/:artistId/albums`
 
-> 
+> Reads all albums of an artist
+
+**GET** `/api/albums/:albumId`
+
+> Reads a specific album by ID 
+
+**GET** `/api/users/:userId/albums`
+
+> Reads albums a user added to their library
+
 
 ## Playlists:
 
-**** `/api/???`
+**POST** `/api/playlists`
 
-> 
+> Creates a new playlist
+
+**GET** `/api/users/:userId/playlists`
+
+> Gets playlists for a user
