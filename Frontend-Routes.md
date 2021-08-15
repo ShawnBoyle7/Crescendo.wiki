@@ -81,12 +81,4 @@
 
 > Displays a directory of artists sorted by genre
 
-**GET** `/genres/:genreId/songs`
-
-> Displays a directory of songs from a specific genre
-
-**GET** `/genres/:genreId/songs/:songId`
-
-> Displays a specific song from a specific genre
-
 
