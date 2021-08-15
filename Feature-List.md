@@ -1,1 +1,27 @@
-# 
+# MVP Feature List
+
+## 1. Account creation, sign up, log in, log out, demo login.
+
+* Users can sign up, log in, log out.
+* Users can log in as a demo user for demonstration.
+* Users can access a personal library of playlists, artists, and albums if logged in.
+
+## 2. Hosting on Heroku
+
+* Hosted constantly for 24/7 access.
+
+## 3. Playlists
+
+* Logged in users can create, view, edit, and delete playlists of songs.
+
+## 4. Artists
+
+* Logged in users can follow an artist to add them to their library.
+* All users can browse artists sorted by genre.
+* All users can access an artist's page, where they can view their information and discography.
+
+## 5. Albums
+
+## 6. Genres
+
+## 7. Songs
