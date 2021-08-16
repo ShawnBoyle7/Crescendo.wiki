@@ -10,4 +10,4 @@ Routes that the user can navigate to.
 Routes that the frontend will fetch to for data.
 
 ## [Database Schema](https://github.com/ShawnBoyle7/sb-solo-project/wiki/Database-Schema)
-My schema for the database structure of TBD.
+My schema for the database structure of Crescendo.
