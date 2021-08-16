@@ -1,4 +1,4 @@
-# This is the TBD wiki!
+# This is the Crescendo wiki!
 
 ## [Feature List](https://github.com/ShawnBoyle7/sb-solo-project/wiki/Feature-List)
 List of features for TBD.
