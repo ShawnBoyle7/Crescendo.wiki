@@ -3,7 +3,7 @@
 ## [Feature List](https://github.com/ShawnBoyle7/sb-solo-project/wiki/Feature-List)
 List of features for Crescendo
 
-## [Frontend Routes](https://github.com/ShawnBoyle7/sb-solo-project/wiki/Frontend-Routes)
+## [Frontend Routes](https://github.com/ShawnBoyle7/Crescendo/wiki/Frontend-Routes)
 Routes that the user can navigate to.
 
 ## [API Routes](https://github.com/ShawnBoyle7/Crescendo/wiki/API-Routes)
