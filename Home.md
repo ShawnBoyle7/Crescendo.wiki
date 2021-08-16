@@ -1,7 +1,7 @@
 # This is the Crescendo wiki!
 
 ## [Feature List](https://github.com/ShawnBoyle7/sb-solo-project/wiki/Feature-List)
-List of features for TBD.
+List of features for Crescendo
 
 ## [Frontend Routes](https://github.com/ShawnBoyle7/sb-solo-project/wiki/Frontend-Routes)
 Routes that the user can navigate to.
